@@ -1,0 +1,83 @@
+2025-11-12 05:17:41.840 -05:00 [INF] Now listening on: https://localhost:7021
+2025-11-12 05:17:42.019 -05:00 [INF] Now listening on: http://localhost:5009
+2025-11-12 05:17:42.162 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-12 05:17:42.167 -05:00 [INF] Hosting environment: Development
+2025-11-12 05:17:42.178 -05:00 [INF] Content root path: C:\ApiTask\ApiTask\ApiTask
+2025-11-12 05:17:45.432 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7021/swagger - null null
+2025-11-12 05:17:47.040 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7021/swagger - 301 0 null 1617.5858ms
+2025-11-12 05:17:47.060 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7021/swagger/index.html - null null
+2025-11-12 05:17:47.339 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7021/swagger/index.html - 200 null text/html;charset=utf-8 279.4808ms
+2025-11-12 05:17:47.361 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7021/swagger/swagger-ui.css - null null
+2025-11-12 05:17:47.363 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7021/swagger/swagger-ui-bundle.js - null null
+2025-11-12 05:17:47.363 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7021/swagger/swagger-ui-standalone-preset.js - null null
+2025-11-12 05:17:47.448 -05:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-11-12 05:17:47.468 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7021/swagger/swagger-ui.css - 200 152034 text/css 107.5211ms
+2025-11-12 05:17:47.476 -05:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-11-12 05:17:47.487 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7021/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-12 05:17:47.559 -05:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-11-12 05:17:47.578 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7021/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 215.2929ms
+2025-11-12 05:17:47.586 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7021/_vs/browserLink - null null
+2025-11-12 05:17:47.633 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7021/_framework/aspnetcore-browser-refresh.js - 200 16499 application/javascript; charset=utf-8 146.1249ms
+2025-11-12 05:17:47.668 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7021/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 305.5246ms
+2025-11-12 05:17:47.991 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7021/_vs/browserLink - 200 null text/javascript; charset=UTF-8 404.9604ms
+2025-11-12 05:17:48.831 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7021/swagger/v1/swagger.json - null null
+2025-11-12 05:17:48.891 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7021/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 60.1659ms
+2025-11-12 05:17:49.529 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7021/swagger/favicon-32x32.png - null null
+2025-11-12 05:17:49.551 -05:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-11-12 05:17:49.575 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7021/swagger/favicon-32x32.png - 200 628 image/png 45.5022ms
+2025-11-12 05:27:59.031 -05:00 [INF] Request starting HTTP/2 GET https://localhost:44301/swagger - null null
+2025-11-12 05:27:59.102 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-12 05:27:59.207 -05:00 [INF] Hosting environment: Development
+2025-11-12 05:27:59.207 -05:00 [INF] Content root path: C:\ApiTask\ApiTask\ApiTask
+2025-11-12 05:28:00.211 -05:00 [INF] Request starting HTTP/2 GET https://localhost:44301/swagger/index.html - null null
+2025-11-12 05:28:00.269 -05:00 [INF] Request finished HTTP/2 GET https://localhost:44301/swagger - 301 null null 1277.9751ms
+2025-11-12 05:28:00.467 -05:00 [INF] Request finished HTTP/2 GET https://localhost:44301/swagger/index.html - 200 null text/html;charset=utf-8 256.2098ms
+2025-11-12 05:28:00.497 -05:00 [INF] Request starting HTTP/2 GET https://localhost:44301/swagger/swagger-ui-bundle.js - null null
+2025-11-12 05:28:00.503 -05:00 [INF] Request starting HTTP/2 GET https://localhost:44301/swagger/swagger-ui-standalone-preset.js - null null
+2025-11-12 05:28:00.504 -05:00 [INF] Request starting HTTP/2 GET https://localhost:44301/swagger/swagger-ui.css - null null
+2025-11-12 05:28:00.577 -05:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-11-12 05:28:00.577 -05:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-11-12 05:28:00.601 -05:00 [INF] Request finished HTTP/2 GET https://localhost:44301/swagger/swagger-ui.css - 200 152034 text/css 97.4462ms
+2025-11-12 05:28:00.608 -05:00 [INF] Request finished HTTP/2 GET https://localhost:44301/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 105.5288ms
+2025-11-12 05:28:00.615 -05:00 [INF] Request starting HTTP/2 GET https://localhost:44301/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-12 05:28:00.625 -05:00 [INF] Request finished HTTP/2 GET https://localhost:44301/_framework/aspnetcore-browser-refresh.js - 200 16499 application/javascript; charset=utf-8 7.1863ms
+2025-11-12 05:28:00.628 -05:00 [INF] Request starting HTTP/2 GET https://localhost:44301/_vs/browserLink - null null
+2025-11-12 05:28:00.658 -05:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-11-12 05:28:00.780 -05:00 [INF] Request finished HTTP/2 GET https://localhost:44301/_vs/browserLink - 200 null text/javascript; charset=UTF-8 151.4729ms
+2025-11-12 05:28:00.859 -05:00 [INF] Request finished HTTP/2 GET https://localhost:44301/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 361.8541ms
+2025-11-12 05:28:02.298 -05:00 [INF] Request starting HTTP/2 GET https://localhost:44301/swagger/v1/swagger.json - null null
+2025-11-12 05:28:02.326 -05:00 [INF] Request finished HTTP/2 GET https://localhost:44301/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 27.894ms
+2025-11-12 05:28:02.525 -05:00 [INF] Request starting HTTP/2 GET https://localhost:44301/swagger/favicon-32x32.png - null null
+2025-11-12 05:28:02.527 -05:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-11-12 05:28:02.527 -05:00 [INF] Request finished HTTP/2 GET https://localhost:44301/swagger/favicon-32x32.png - 200 628 image/png 2.0158ms
+2025-11-12 05:30:10.344 -05:00 [INF] Now listening on: https://localhost:7021
+2025-11-12 05:30:12.699 -05:00 [INF] Now listening on: http://localhost:5009
+2025-11-12 05:30:12.995 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-12 05:30:13.035 -05:00 [INF] Hosting environment: Development
+2025-11-12 05:30:13.071 -05:00 [INF] Content root path: C:\ApiTask\ApiTask\ApiTask
+2025-11-12 05:48:16.247 -05:00 [INF] Now listening on: https://localhost:7021
+2025-11-12 05:48:16.438 -05:00 [INF] Now listening on: http://localhost:5009
+2025-11-12 05:48:18.500 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7021/swagger/index.html - null null
+2025-11-12 05:48:18.626 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-12 05:48:18.675 -05:00 [INF] Hosting environment: Development
+2025-11-12 05:48:18.737 -05:00 [INF] Content root path: C:\ApiTask\ApiTask\ApiTask
+2025-11-12 05:48:19.315 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7021/swagger/index.html - 200 null text/html;charset=utf-8 818.0917ms
+2025-11-12 05:48:28.481 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7021/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-12 05:48:28.487 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7021/_vs/browserLink - null null
+2025-11-12 05:48:30.720 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7021/_framework/aspnetcore-browser-refresh.js - 200 16499 application/javascript; charset=utf-8 2243.6171ms
+2025-11-12 05:48:31.324 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7021/_vs/browserLink - 200 null text/javascript; charset=UTF-8 2836.6706ms
+2025-11-12 05:48:32.287 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7021/swagger/v1/swagger.json - null null
+2025-11-12 05:48:32.338 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7021/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 51.3001ms
+2025-11-12 16:51:28.365 -05:00 [INF] Now listening on: https://localhost:7021
+2025-11-12 16:51:28.535 -05:00 [INF] Now listening on: http://localhost:5009
+2025-11-12 16:51:28.806 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-12 16:51:28.816 -05:00 [INF] Hosting environment: Development
+2025-11-12 16:51:28.818 -05:00 [INF] Content root path: C:\ApiTask\ApiTask\ApiTask
+2025-11-12 16:51:31.070 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7021/swagger/index.html - null null
+2025-11-12 16:51:32.407 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7021/swagger/index.html - 200 null text/html;charset=utf-8 1352.19ms
+2025-11-12 16:51:32.444 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7021/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-12 16:51:32.444 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7021/_vs/browserLink - null null
+2025-11-12 16:51:32.536 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7021/_framework/aspnetcore-browser-refresh.js - 200 16499 application/javascript; charset=utf-8 92.9951ms
+2025-11-12 16:51:34.016 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7021/_vs/browserLink - 200 null text/javascript; charset=UTF-8 1571.906ms
+2025-11-12 16:51:34.284 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7021/swagger/v1/swagger.json - null null
+2025-11-12 16:51:36.277 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7021/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 1992.9511ms
